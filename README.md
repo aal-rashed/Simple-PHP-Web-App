@@ -1,4 +1,5 @@
-# Simple PHP Web App – Name & Age Database with Status Toggle
+# Simple PHP Web App 
+Name & Age Database with Status Toggle
 
 This project is a simple web application built using PHP, HTML, JavaScript, CSS, and SQL.  
 It allows users to submit their name and age, store the data in a MySQL database, display all records, and toggle each record’s status (0 ↔ 1) using AJAX without refreshing the page.
@@ -115,7 +116,7 @@ CREATE TABLE persons (
 ### Step 4 — Update database credentials
 - In both `index.php` and `Toggle.php`, set:
 
-  - `$servername = "sql204.infinityfree.com";`  
+  - `$servername = "your_servername";`  
   - `$username = "your_username";`  
   - `$password = "your_password";`  
   - `$dbname = "your_database_name";`
